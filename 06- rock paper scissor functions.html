@@ -1,0 +1,76 @@
+<!DOCTYPE html> 
+<html>   
+  <head>     
+    <title>
+      using functions
+    </title>   
+  </head>   
+
+  <body>    
+
+    <button onclick="
+      pickComputerMove();
+      let result= '';
+      if (computerguess === 'rock'){
+        result='tie'
+      }else if(computerguess==='paper'){
+        result='you lose'
+      }else if(computerguess ==='scissor'){
+        result='you win'
+      }
+
+      
+
+      alert(`you picked rock. computer picked ${computerguess} ${result}  `);
+    ">rock</button>     
+
+    <button onclick="
+      pickComputerMove();
+      let result= '';
+      if (computerguess === 'rock'){
+        result='you win'
+      }else if(computerguess==='paper'){
+        result='tie'
+      }else if(computerguess ==='scissor'){
+        result='you lose'
+      }
+
+      alert(`you picked paper. computer picked ${computerguess} ${result}`);
+    ">paper</button>        
+
+    <button onclick="
+      pickComputerMove();
+      let result= '';
+      if (computerguess === 'rock'){
+        result='you lose'
+      }else if(computerguess==='paper'){
+        result='you win'
+      }else if(computerguess ==='scissor'){
+        result='tie'
+      }
+
+      alert(`you picked scissor. computer picked ${computerguess} ${result}`);
+    ">scissor</button>    
+
+  </body>   
+
+  <script> 
+  
+  
+    let computerguess ="";
+
+    function pickComputerMove(){
+      const randomNumber = Math.random();
+
+      if(randomNumber >=0 && randomNumber < 1/3){
+        computerguess="rock"
+      }else if(randomNumber >=1/3 && randomNumber < 2/3){
+        computerguess ="paper"
+      }else{
+        computerguess ="scissor"
+      }
+
+      console.log(computerguess)
+    }
+  </script> 
+</html>
